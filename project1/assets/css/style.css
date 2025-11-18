@@ -1,0 +1,134 @@
+/*GLOBAL*/
+body {
+  font-family: 'Inter', sans-serif;
+  color: #333;
+}
+
+.logo-text {
+  font-weight: 700;
+  font-size: 20px;
+  color: #000;
+}
+
+.hero-img {
+  max-width: 100%;
+}
+
+/* Buttons */
+.btn-warning {
+  background: #FFD500;
+  border: none;
+  font-weight: 600;
+  color: #000;
+}
+
+.btn-warning:hover {
+  background: #e6c100;
+}
+
+/* Small descriptions */
+.small-desc div {
+  font-size: 14px;
+  color: #666;
+}
+
+.small-desc div img {
+  display: inline-block;
+}
+
+/* Decoration image */
+.small-tilt {
+  width: 100px;
+  transform: rotate(-15deg);
+  bottom: -20px;
+  left: 20px;
+}
+
+
+/* SPECIALITIES */
+.special-scroll {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 0 15px;
+}
+
+.special-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.special-card {
+  min-width: 160px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.special-card:hover {
+  transform: translateY(-4px);
+}
+
+.special-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+
+/*SLIDER ARROWS */
+.scroll-btn {
+  position: absolute;
+  top: 58%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.left-btn { left: 0; }
+.right-btn { right: 0; }
+
+.scroll-btn i {
+  font-size: 20px;
+  color: #666;
+}
+
+
+/* STATS SECTION */
+.stats-section {
+  background-image: url("/project1/assets/image/chanh_banner.jpg"); /* bạn giữ nguyên */
+  background-size: cover;
+  background-position: center;
+  padding: 50px 0;
+}
+
+.stat-img {
+  position: relative;
+  display: inline-block;
+}
+
+.stat-img img {
+  width: 120px;
+  height: auto;
+}
+
+.stat-number {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 42px;
+  font-weight: 700;
+  color: #2f2f2a;
+}

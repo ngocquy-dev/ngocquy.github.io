@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YellowKitchens</title>
+
+  <!-- Bootstrap & Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <nav class="navbar navbar-expand-lg py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold logo-text" href="#">yellowkitchen</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-3 align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal"><i class="bi bi-person"></i> Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-cart"></i> <span id="cartCount">0</span></a></li>
+          <li class="nav-item"><a class="btn btn-outline-dark px-3" href="#">☰</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero py-5 position-relative">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold mb-4">Your Food court at home</h1>
+          <div class="d-flex gap-3 mb-4">
+            <button class="btn btn-warning px-4">Delivery</button>
+            <button class="btn btn-outline-secondary px-4">Takeout</button>
+          </div>
+          <div class="d-flex flex-wrap gap-3 small-desc mt-3">
+            <div class="d-flex align-items-center gap-2">
+              <img src="./assets/image/time-eat.png" alt="Delivery" width="24">
+              <span>Delivery in all Paris in less than 30 minutes</span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <img src="./assets/image/delivery.png" alt="Free delivery" width="24">
+              <span>Free delivery from 29 euros</span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <img src="./assets/image/Group.png" alt="Fresh products" width="24">
+              <span>Only fresh French products</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center position-relative">
+          <img src="./assets/image/banner.png" class="img-fluid hero-img" alt="">
+          <img src="./assets/image/rucola-cỏ.png" class="position-absolute small-tilt" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESTAURANTS -->
+  <section class="py-5">
+    <div class="container">
+      <div class="d-flex justify-content-between mb-4">
+        <h2 class="fw-bold">Restaurants</h2>
+        <button class="btn btn-outline-secondary">Show all</button>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-3"><div class="card shadow-sm border-0"><img src="./assets/image/restaurant.png" class="card-img-top"><div class="card-body text-center"><p class="fw-bold">BURGER D’LICE</p></div></div></div>
+        <div class="col-md-3"><div class="card shadow-sm border-0"><img src="./assets/image/restaurant2.png" class="card-img-top"><div class="card-body text-center"><p class="fw-bold">IL PASTIFICIO</p></div></div></div>
+        <div class="col-md-3"><div class="card shadow-sm border-0"><img src="./assets/image/restaurant3.png" class="card-img-top"><div class="card-body text-center"><p class="fw-bold">BELLINE VEGGIE</p></div></div></div>
+        <div class="col-md-3"><div class="card shadow-sm border-0"><img src="./assets/image/restaurant4.png" class="card-img-top"><div class="card-body text-center"><p class="fw-bold">TORTILLA MEX</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEAREST RESTAURANT -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-3">Your nearest restaurants</h2>
+      <p class="text-muted mb-4">Each kitchen works with its own delivery area to deliver food to you as soon as possible</p>
+      <div class="d-flex gap-2">
+        <input type="text" id="addressInput" class="form-control" placeholder="Enter delivery address">
+        <button class="btn btn-warning px-4" onclick="sendAddress()">Send</button>
+      </div>
+      <p id="addressResult" class="mt-2 text-muted"></p>
+    </div>
+  </section>
+
+  <!-- SPECIALITIES -->
+  <section class="py-5 position-relative">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold">Specialities</h2>
+        <button class="btn btn-light text-secondary px-4">show all</button>
+      </div>
+      <button class="scroll-btn left-btn" id="leftBtn"><i class="bi bi-chevron-left"></i></button>
+      <div id="specialScroll" class="special-scroll d-flex gap-3 overflow-auto">
+        <div class="special-card text-center"><img src="./assets/image/icon1.png" class="special-img"><p>Bagel</p></div>
+        <div class="special-card text-center"><img src="./assets/image/burger.png" class="special-img"><p>Burger</p></div>
+        <div class="special-card text-center"><img src="./assets/image/chicken.png" class="special-img"><p>Chicken</p></div>
+        <div class="special-card text-center"><img src="./assets/image/fish.png" class="special-img"><p>Fish</p></div>
+        <div class="special-card text-center"><img src="./assets/image/fishnchips.png" class="special-img"><p>Fish & Chips</p></div>
+        <div class="special-card text-center"><img src="./assets/image/raviolli.png" class="special-img"><p>Salads</p></div>
+        <div class="special-card text-center"><img src="./assets/image/pizza.png" class="special-img"><p>Pizza</p></div>
+        <div class="special-card text-center"><img src="./assets/image/vegan.png" class="special-img"><p>Pasta</p></div>
+      </div>
+      <button class="scroll-btn right-btn" id="rightBtn"><i class="bi bi-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section py-5">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col"><div class="stat-img"><img src="./assets/image/Component 7.png" alt=""><span class="stat-number"></span></div></div>
+        <div class="col"><div class="stat-img"><img src="./assets/image/Component 8.png" alt=""><span class="stat-number"></span></div></div>
+        <div class="col"><div class="stat-img"><img src="./assets/image/Component 9.png" alt=""><span class="stat-number"></span></div></div>
+        <div class="col"><div class="stat-img"><img src="./assets/image/Component 10.png" alt=""><span class="stat-number"></span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="py-5 text-center">
+    <div class="container">
+      <img src="./assets/image/Map.png" class="img-fluid shadow" alt="">
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="py-5">
+    <div class="container">
+      <h3 class="fw-bold mb-4">#YellowKitchens <span class="text-muted fw-400">in instagram</span></h3>
+      <div class="row g-4">
+        <div class="col-6 col-md-3"><img src="./assets/image/Rectangle 10.png" class="img-fluid rounded" alt="ig-1"></div>
+        <div class="col-6 col-md-3"><img src="./assets/image/Rectangle 11.png" class="img-fluid rounded" alt="ig-2"></div>
+        <div class="col-6 col-md-3"><img src="./assets/image/Rectangle 12.png" class="img-fluid rounded" alt="ig-3"></div>
+        <div class="col-6 col-md-3"><img src="./assets/image/Rectangle 13.png" class="img-fluid rounded" alt="ig-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-5 bg-dark text-light">
+    <div class="container">
+      <div class="row gy-4 align-items-start">
+        <div class="col-12 col-md-3">
+          <img src="./assets/image/logo.png" alt="Yellow Kitchen Logo" class="footer-logo">
+          <div class="app-badges mt-3">
+            <img src="./assets/image/app-img1-1.png" alt="App Store" class="badge-img">
+            <img src="./assets/image/app-img2-1.png" alt="Google Play" class="badge-img">
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <h5>About us</h5>
+          <p class="mb-0 small">Concept<br>Franchise<br>Business<br>Restaurant signup<br>For investors</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h5>Get help</h5>
+          <p class="mb-0 small">Read FAQs<br>Restaurants<br>Specialities<br>Sign up to deliver</p>
+        </div>
+        <div class="col-12 col-md-3">
+          <h5>Contact us</h5>
+          <p class="mb-0 small">Yellow kitchen Paris 11<br>69 avenue de la République 75011 Paris<br>0800 111 126<br>contact@yellowkitchens.com</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LOGIN MODAL -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+      <div class="modal-header border-0">
+        <h5 class="modal-title" id="loginModalLabel">Login</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-3">
+          <input id="loginEmail" type="email" class="form-control" placeholder="Email">
+        </div>
+        <div class="mb-3">
+          <input id="loginPass" type="password" class="form-control" placeholder="Password">
+        </div>
+        <button class="btn btn-primary w-100" onclick="login()">Login</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS + Popper -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+
+
+  <!-- JS -->
+  <script src="./assets/scripts/scripts.js"></script>
+
+</body>
+</html>
